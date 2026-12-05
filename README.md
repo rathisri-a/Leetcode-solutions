@@ -15,10 +15,10 @@
 
 | Difficulty | Solved |
 |-----------|-------:|
-| Easy | 34 |
-| Medium | 12 |
+| Easy | 35 |
+| Medium | 15 |
 | Hard | 1 |
-| **Total** | **47** |
+| **Total** | **51** |
 
 ## 📅 Submission Heatmap
 
